@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mechanical-energy/static/css/main.4fcbea1c.css",
+    "main.js": "/mechanical-energy/static/js/main.836dc2c2.js",
+    "index.html": "/mechanical-energy/index.html",
+    "main.4fcbea1c.css.map": "/mechanical-energy/static/css/main.4fcbea1c.css.map",
+    "main.836dc2c2.js.map": "/mechanical-energy/static/js/main.836dc2c2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4fcbea1c.css",
+    "static/js/main.836dc2c2.js"
+  ]
+}
